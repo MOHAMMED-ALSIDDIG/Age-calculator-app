@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age calculator app</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <main>
+    <section>
+          <article class="input_date">
+              <form action="">
+                <div class="input_group">
+                  <label for="input_day" class="lab_day">Day</label>
+                  <input type="number" placeholder="DD" maxlength="2" id="input_day" required>
+                  <span class=" error  errorDay"></span>
+                </div>
+                <div class="input_group">
+                  <label for="input_month" class="lab_mon">Month</label>
+                  <input type="number" placeholder="MM" maxlength="2" id="input_month" required>
+                  <span class=" error  errorMonth"></span>
+                </div>
+                <div class="input_group">
+                  <label for="input_year" class="lab_yea">Year</label>
+                  <input type="number" placeholder="YYYY" maxlength="4" id="input_year" required>
+                  <span class=" error  errorYear"></span>
+                </div>
+                
+              </form>
+              <div class="arrow_container">
+                <div class="icon-arrow" id="btn_submit">
+                 <img src="assets/images/icon-arrow.svg" alt="">
+              </div>
+              </div>
+          </article>
+          <article class="output_age">
+                <h2><span id="output_year">-- </span>years</h2>
+                <h2><span id="output_month">-- </span>months</h2>
+                <h2><span id="output_day">-- </span>days</h2>
+          </article>
+      </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
